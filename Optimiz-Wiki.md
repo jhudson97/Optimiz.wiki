@@ -1,13 +1,13 @@
-## Optimiz Basics & Quick Start Guide
+### Optimiz Basics & Quick Start Guide
 
 ***
-##  Principal Topics
+###  Principal Topics
 
 ***
-## Video Recordings & Trainings
+### Video Recordings & Trainings
 
 ***
-## Important Links
+### Important Links
 
 ***
-## FAQ
+### FAQ
