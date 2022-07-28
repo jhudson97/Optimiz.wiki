@@ -4,13 +4,13 @@ Sample subcategories related to entry level users go here
 ***
 ###  Principal Topics
 [Requests](Requests) <br />
-Planning <br />
-Shipments <br />
-Loads <br />
-Docks <br />
-Entities <br />
-Landing Pages <br />
-Portals
+[Planning](Planning) <br />
+[Shipments](Shipments) <br />
+[Loads](Loads) <br />
+[Docks](Docks) <br />
+[Entities](Entities) <br />
+[Landing Pages](Landing Pages) <br />
+[Portals](Portals)
 
 ***
 ### Resources
