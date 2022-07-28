@@ -2,7 +2,7 @@
 
 ***
 ###  Principal Topics
-Requests
+[Requests](https://github.com/jhudson97/Optimiz/wiki/Requests)
 
 ***
 ### Video Recordings & Trainings
