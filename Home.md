@@ -13,7 +13,7 @@ Sample subcategories related to entry level users go here
 [Landing Pages](Landing-Pages) <br />
 [Portals](Portals)
 
-*
+***
 ### Resources
 TODO <br />
 Important Links <br />
