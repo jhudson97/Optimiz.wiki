@@ -1,4 +1,4 @@
-### [[Basics And Quick Start Guide|Basics And Quick Start Guide]]
+### Getting Started
 Sample subcategories go here
 
 ***
