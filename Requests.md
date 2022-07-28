@@ -4,9 +4,6 @@ Some functionalities go here
 Another would go here
 
 ***
-***
-
-
 ## SAF Management
 ### Create a SAF
 
