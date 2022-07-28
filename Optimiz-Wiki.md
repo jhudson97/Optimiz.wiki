@@ -2,8 +2,7 @@
 
 ***
 ###  Principal Topics
-[Requests](Requests)
-`\n`
+[Requests](Requests) <br />
 Planning
 Shipments
 Loads
