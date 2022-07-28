@@ -1,6 +1,3 @@
-# Optimiz Basics & Quick Start Guide
-
-***
 ## Optimiz Basics & Quick Start Guide
 
 ***
