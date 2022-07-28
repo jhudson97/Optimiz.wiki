@@ -1,5 +1,5 @@
 ### Getting Started
-Sample subcategories go here
+Sample subcategories related to entry level users go here
 
 ***
 ###  Principal Topics
