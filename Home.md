@@ -13,10 +13,8 @@ Landing Pages <br />
 Portals
 
 ***
-### Video Recordings & Trainings
-
-***
-### Important Links
-
-***
-### FAQ
+### Resources
+Important Links <br />
+FAQ <br />
+Training and Video Materials <br />
+ETC.
