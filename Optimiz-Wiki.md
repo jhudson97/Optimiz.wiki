@@ -2,6 +2,16 @@
 
 ***
 ###  Principal Topics
+Requests
+Planning
+Shipments
+Loads
+Docks
+Entities
+Track and Trace
+Order Creation
+SCM
+Portals
 
 ***
 ### Video Recordings & Trainings
