@@ -1,4 +1,5 @@
 ### Getting Started
+TODO <br />
 Sample subcategories related to entry level users go here
 
 ***
@@ -14,6 +15,7 @@ Sample subcategories related to entry level users go here
 
 ***
 ### Resources
+TODO <br />
 Important Links <br />
 FAQ <br />
 Training and Video Materials <br />
