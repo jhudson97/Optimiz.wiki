@@ -9,7 +9,7 @@ Sample subcategories related to entry level users go here
 [Loads](Loads) <br />
 [Docks](Docks) <br />
 [Entities](Entities) <br />
-[Landing Pages](Landing Pages) <br />
+[Landing Pages](Landing-Pages) <br />
 [Portals](Portals)
 
 ***
