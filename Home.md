@@ -1,4 +1,4 @@
-### Optimiz Basics & Quick Start Guide
+### [Basics & Quick Start Guide](Basics & Quick Start Guide)
 
 ***
 ###  Principal Topics
