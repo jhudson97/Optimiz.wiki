@@ -1,9 +1,9 @@
-### Getting Started
+# Getting Started
 TODO <br />
 Sample subcategories related to entry level users go here
 
 ***
-###  Principal Topics
+#  Principal Topics
 [Requests](Requests) <br />
 [Planning](Planning) <br />
 [Shipments](Shipments) <br />
@@ -13,7 +13,7 @@ Sample subcategories related to entry level users go here
 [Landing Pages](Landing-Pages) <br />
 [Portals](Portals)
 
-***
+*
 ### Resources
 TODO <br />
 Important Links <br />
