@@ -2,7 +2,7 @@
 Some description would go here.
 
 # Entity Types
-[Bill-To Entities](Bill-To-Entities) <br />
+[Bill To Entities](Bill-To-Entities) <br />
 [Broker Entities](Broker-Entities) <br />
 [Carrier Entities](Carrier-Entities) <br />
 [Hub Entities](Hub-Entities) <br />
