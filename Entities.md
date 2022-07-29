@@ -2,14 +2,14 @@
 Some description would go here.
 
 # Entity Types
-[Bill-To Entities](Bill-To-Entities)
-[Broker Entities](Broker-Entities)
-[Carrier Entities](Carrier-Entities)
-[Hub Entities](Hub-Entities)
-[Miscellaneous Vendor Entities](Miscellaneous-Vendor-Entities)
-[Payment Party Entities](Payment-Party Entities)
-[Ship From Entities](Ship-From Entities)
-[Ship To Entities](Ship-To Entities)
+[Bill-To Entities](Bill-To-Entities) <br />
+[Broker Entities](Broker-Entities) <br />
+[Carrier Entities](Carrier-Entities) <br />
+[Hub Entities](Hub-Entities) <br />
+[Miscellaneous Vendor Entities](Miscellaneous-Vendor-Entities) <br />
+[Payment Party Entities](Payment-Party-Entities) <br />
+[Ship From Entities](Ship-From-Entities) <br />
+[Ship To Entities](Ship-To-Entities)
 
 
 # Formatting Guidelines and Precautions
