@@ -1,8 +1,10 @@
 # What are Entities?
-    Entities contain information about companies, carriers, suppliers, and more. The information and categories contained in the Entities database allow Optimiz to automatically perform various tasks, such as load entry and accounting functions. Entity information is used in all areas of the application, serving as a single source for all the contact information used in Optimiz.
+
+
+    An entity is any company with which ProTrans conducts business. Optimiz stores information about entities, such as business hours, mailing and email addresses, contact names, and telephone numbers, and creates relationships between entities. Relationships between entities are created to auto-populate various fields within Optimiz.
 <br />
 <br/>
-    An entity is any company with which ProTrans conducts business. Optimiz stores information about entities, such as business hours, mailing and email addresses, contact names, and telephone numbers, and creates relationships between entities. Relationships between entities are created to auto-populate various fields within Optimiz.
+    Entities contain information about companies, carriers, suppliers, and more. The information and categories contained in the Entities database allow Optimiz to automatically perform various tasks, such as load entry and accounting functions. Entity information is used in all areas of the application, serving as a single source for all the contact information used in Optimiz.
 
 # Entity Types
 [Bill To Entities](Bill-To-Entities) <br />
