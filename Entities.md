@@ -1,8 +1,6 @@
 # What are Entities?
 
 
-    Entities contain information about companies, carriers, suppliers, and more. The information and categories contained in the Entities database allow Optimiz to automatically perform various tasks, such as load entry and accounting functions. Entity information is used in all areas of the application, serving as a single source for all the contact information used in Optimiz.
-
 # Entity Types
 [Bill To Entities](Bill-To-Entities) <br />
 [Broker Entities](Broker-Entities) <br />
