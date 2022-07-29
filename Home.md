@@ -5,7 +5,7 @@ The purpose of this wiki is to outline the processes, logic, and functionalities
 
 
 ***
-#  Principal Topics
+#  Main Functionalities
 [Docks](Docks) <br />
 [Entities](Entities) <br />
 [Landing Pages](Landing-Pages) <br />
