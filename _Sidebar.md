@@ -3,6 +3,6 @@
 ***
 [Home](Home) <br />
 [Getting Started](Getting-Started) <br />
-Resources <br />
-ETC.
+etc.
+
 
