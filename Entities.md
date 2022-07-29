@@ -17,6 +17,6 @@ Some description would go here.
 ## Access Entities
 ## Add an Additional type to an Entity
 ## Add or Modify a Geo Fence for an Entity
-##Edit Entity Type Status
+## Edit Entity Type Status
 ## Import Entities from a Spreadsheet
 ## Search for an Entity
