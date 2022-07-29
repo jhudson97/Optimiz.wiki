@@ -4,7 +4,7 @@ The purpose of this wiki is to outline the processes, logic, and functionalities
 <https://optimiz.protrans.com> <br />
 
 
-***
+
 #  Areas
 [Docks](Docks) <br />
 [Entities](Entities) <br />
@@ -16,7 +16,7 @@ The purpose of this wiki is to outline the processes, logic, and functionalities
 [Requests](Requests) <br />
 [Shipments](Shipments)
 
-***
+
 # Resources
 TODO <br />
 Important Links <br />
