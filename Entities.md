@@ -2,21 +2,21 @@
 Some description would go here.
 
 # Entity Types
-## Bill-To Entities
-## Broker Entities
-## Carrier Entities
-## Hub Entities
-## Miscellaneous Vendor Entities
-## Payment Party Entities
-## Ship From Entities
-## Ship To Entities
+### Bill-To Entities
+### Broker Entities
+### Carrier Entities
+### Hub Entities
+### Miscellaneous Vendor Entities
+### Payment Party Entities
+### Ship From Entities
+### Ship To Entities
 
-#Formatting Guidelines and Precautions
+# Formatting Guidelines and Precautions
 
 # Processes 
-## Access Entities
-## Add an Additional type to an Entity
-## Add or Modify a Geo Fence for an Entity
-## Edit Entity Type Status
-## Import Entities from a Spreadsheet
-## Search for an Entity
+### Access Entities
+### Add an Additional type to an Entity
+### Add or Modify a Geo Fence for an Entity
+### Edit Entity Type Status
+### Import Entities from a Spreadsheet
+### Search for an Entity
