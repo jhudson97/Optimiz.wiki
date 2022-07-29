@@ -2,6 +2,7 @@
 Some description would go here.
 
 # Entity Types
+These could each have their own seperate page.
 ### Bill-To Entities
 ### Broker Entities
 ### Carrier Entities
@@ -12,6 +13,7 @@ Some description would go here.
 ### Ship To Entities
 
 # Formatting Guidelines and Precautions
+Some Description would go here
 
 # Processes 
 ### Access Entities
