@@ -10,7 +10,7 @@ Sample subcategories related to entry level users go here
 [Loads](Loads) <br />
 [Planning](Planning) <br />
 [Portals](Portals) <br />
-[Products](Products) <br />
+[Product](Product) <br />
 [Requests](Requests) <br />
 [Shipments](Shipments)
 
