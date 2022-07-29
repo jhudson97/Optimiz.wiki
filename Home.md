@@ -1,7 +1,8 @@
 # Introduction
+The purpose of this wiki is to outline the processes, logic, and functionalities of Optimiz.
+
 <https://optimiz.protrans.com> <br />
-TODO <br />
-Sample subcategories related to entry level users go here
+
 
 ***
 #  Principal Topics
