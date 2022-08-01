@@ -18,10 +18,9 @@ The purpose of this wiki is to outline the processes, logic, and functionalities
 
 
 # Resources
-TODO <br />
-Important Links <br />
-FAQ <br />
-Training and Video Materials <br />
+[Links](Links) <br />
+[FAQ](FAQ) <br />
+[Training and Video Materials](Training and Video Materials) <br />
 [Index](Index) <br />
 ETC.
 
