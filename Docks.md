@@ -1,4 +1,4 @@
-# What is a Dock?
+# Overview
 A dock is an entrance or exit point for goods that are being loaded or unloaded from trucks. 
 # Areas
 The following are places where one interacts with docks within optimiz. <br />
