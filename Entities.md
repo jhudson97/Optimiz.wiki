@@ -1,4 +1,4 @@
-# What are Entities?
+# Overview
 An entity is any company with which ProTrans conducts business. Optimiz stores information about entities, such as business hours, mailing and email addresses, contact names, and telephone numbers, and creates relationships between entities. Relationships between entities are created to auto-populate various fields within Optimiz.
 
 
