@@ -12,7 +12,10 @@ A Handling Unit represents individual pallets. It contains information about wha
 # Check Calls
 
 
+# Tendering
 
+
+# Other important topics about loads
 
 # Processes
 
