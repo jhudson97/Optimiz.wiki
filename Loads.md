@@ -8,3 +8,11 @@ A Shipment represents freight. It contains information about the origin, destina
 
 A Handling Unit represents individual pallets. It contains information about what is being moved, including product description, NMFC class, freight value, quantity, dimensions, and weight.
 
+
+# Check Calls
+
+
+
+
+# Processes
+
