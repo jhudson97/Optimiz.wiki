@@ -9,10 +9,12 @@ A Shipment represents freight. It contains information about the origin, destina
 A Handling Unit represents individual pallets. It contains information about what is being moved, including product description, NMFC class, freight value, quantity, dimensions, and weight.
 
 
-# Check Calls
+# Components
 
+There are several components of loads that are important enough to warrant their own pages: <br />
 
-# Tendering
+Check Calls <br />
+Tender
 
 
 # Other important topics about loads
