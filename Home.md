@@ -22,7 +22,7 @@ TODO <br />
 Important Links <br />
 FAQ <br />
 Training and Video Materials <br />
-Index <br />
+[Index](Index) <br />
 ETC.
 
 # Reference And Miscellaneous
