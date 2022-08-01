@@ -9,6 +9,6 @@ Planning when working with Optimiz denotes the scheduling and information involv
 
 [Logistics Plans](Logistics-Plans)<br />
 [Dock Planning](Dock-Planning)<br />
-[Planning Management](Planning-Management]<br />
+[Planning Management](Planning-Management)<br />
 [Carrier Planning](Carrier-Planning)<br />
 
